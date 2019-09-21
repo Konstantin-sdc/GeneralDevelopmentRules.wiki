@@ -10,16 +10,16 @@
 | `Instrumental soft` | Инструментальное ПО | Yes
 | `Professional soft` | Профессиональное прикладное ПО | Yes
 |||
-| `Game` | Игра
-| `Mediaplayer` | Воспроизводитель мультимедиа
+| `Game` | Игра | Yes
+| `Mediaplayer` | Воспроизводитель мультимедиа | Yes
 |||
-| `Text editor` | Текстовый редактор
-| `Text processor` | Текстовый процессор
-| `Layout system` | Система вёрстки
-| `Graphics editor` | Графический редактор
-| `DBMS` | Система Управления Базами Данных
-| `Spreadsheet` | Электронная таблица
-| `Web browser` | Веб-браузер
+| `Text editor` | Текстовый редактор | Yes
+| `Text processor` | Текстовый процессор | Yes
+| `Layout system` | Система вёрстки | Yes
+| `Graphics editor` | Графический редактор | Yes
+| `DBMS` | Система Управления Базами Данных | Yes
+| `Spreadsheet` | Электронная таблица | Yes
+| `Web browser` | Веб-браузер | Yes
 |||
 | `Development System` | Система программирования
 | `Assembler` | Ассемблер
