@@ -2,24 +2,24 @@
 
 | Label | Description | Added toLabels
 |--|--|--|
-| system soft | Системное ПО
-| `Application Software` | Прикладное ПО
-| `Entertainment Software` | Развлекательное ПО 
-| `General Application` | Прикладное ПО общего назначения
-| special soft | Прикладное ПО специального назначения
+| `System soft` | Системное ПО
+| `Application soft` | Прикладное ПО
+| `Entertainment soft` | Развлекательное ПО 
+| `General application` | Прикладное ПО общего назначения
+| Special soft | Прикладное ПО специального назначения
 | `Instrumental soft` | Инструментальное ПО
 | `Professional soft` | Профессиональное прикладное ПО
 |||
 | `Game` | Игра
 | `Mediaplayer` | Воспроизводитель мультимедиа
 |||
-| `Text Editor` | Текстовый редактор
-| `Text Processor` | Текстовый процессор
-| `Layout System` | Система вёрстки
-| `Graphics Editor` | Графический редактор
+| `Text editor` | Текстовый редактор
+| `Text processor` | Текстовый процессор
+| `Layout system` | Система вёрстки
+| `Graphics editor` | Графический редактор
 | `DBMS` | Система Управления Базами Данных
 | `Spreadsheet` | Электронная таблица
-| `Web Browser` | Веб-браузер
+| `Web browser` | Веб-браузер
 |||
 | `Development System` | Система программирования
 | `Assembler` | Ассемблер
