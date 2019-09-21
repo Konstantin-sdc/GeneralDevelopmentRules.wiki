@@ -21,16 +21,16 @@
 | `Spreadsheet` | Электронная таблица | Yes
 | `Web browser` | Веб-браузер | Yes
 |||
-| `Development System` | Система программирования
-| `Assembler` | Ассемблер
-| `Translator` | Транслятор
-| `Linker` | Компоновщик
-| `Preprocessor` | Препроцессор исходных текстов
-| `Debugger` | Отладчик
-| `Sourcecode editor` | Редактор исходного кода
-| `Library` | Библиотека
-| `UI editor` | Редактор интерфейса
-| `CASE` | Средство автоматизации разработки ПО
+| `Development System` | Система программирования | Yes
+| `Assembler` | Ассемблер | Yes
+| `Translator` | Транслятор | Yes
+| `Linker` | Компоновщик | Yes
+| `Preprocessor` | Препроцессор исходных текстов | Yes
+| `Debugger` | Отладчик | Yes
+| `Sourcecode editor` | Редактор исходного кода | Yes
+| `Library` | Библиотека | Yes
+| `UI editor` | Редактор интерфейса | Yes
+| `CASE` | Средство автоматизации разработки ПО | Yes
 |||
 | `CAD` | САПР
 | `Workstation` | Автоматизированное рабочее место
