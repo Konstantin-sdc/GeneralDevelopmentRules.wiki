@@ -2,13 +2,13 @@
 
 | Label | Description | Added toLabels
 |--|--|--|
-| `System soft` | Системное ПО
-| `Application soft` | Прикладное ПО
-| `Entertainment soft` | Развлекательное ПО 
-| `General application` | Прикладное ПО общего назначения
-| Special soft | Прикладное ПО специального назначения
-| `Instrumental soft` | Инструментальное ПО
-| `Professional soft` | Профессиональное прикладное ПО
+| `System soft` | Системное ПО | Yes
+| `Application soft` | Прикладное ПО | Yes
+| `Entertainment soft` | Развлекательное ПО | Yes
+| `General application` | Прикладное ПО общего назначения | Yes
+| Special soft | Прикладное ПО специального назначения | Yes
+| `Instrumental soft` | Инструментальное ПО | Yes
+| `Professional soft` | Профессиональное прикладное ПО | Yes
 |||
 | `Game` | Игра
 | `Mediaplayer` | Воспроизводитель мультимедиа
