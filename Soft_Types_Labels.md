@@ -1,6 +1,6 @@
 # Метки типов ПО
 
-| Label | Description | Added toLabels
+| Label | Description | Added to Labels
 |--|--|--|
 | `System soft` | Системное ПО | Yes
 | `Application soft` | Прикладное ПО | Yes
@@ -53,8 +53,8 @@
 | `ABS` | Автоматизированная банковская система | Yes
 | `DBS` | Система дистанционного банковского обслуживания | Yes
 |||
-| `Expert` | Экспертная система
-| `OS` | Операционная система
-| `Shell` | Программа — оболочка
-| `Driver` | Драйвер
-| `Utility` | Утилита
+| `Expert` | Экспертная система | Yes
+| `OS` | Операционная система | Yes
+| `Shell` | Программа — оболочка | Yes
+| `Driver` | Драйвер | Yes
+| `Utility` | Утилита | Yes
